@@ -1,4 +1,5 @@
 # TaxCalc
+![CI](https://github.com/Khamitkar-Dev/taxcalc/actions/workflows/ci.yml/badge.svg)
 
 A small Modern C++ (C++17) income-tax calculator, used as a learning project for DevOps:
 Linux builds, CI/CD, Docker, cloud deployment, Kubernetes, Terraform and monitoring.
